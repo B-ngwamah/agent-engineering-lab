@@ -1,0 +1,14 @@
+# secrets and environments
+.env
+.venv/
+venv/
+# private data: never commit
+real_emails/
+audit_log*.jsonl
+*.db
+# the book's code is the author's, kept locally for reference
+reference/
+# clutter
+__pycache__/
+*.pyc
+.DS_Store
